@@ -2,7 +2,7 @@
 
 This project implements a **multimodal RAG** system that unifies **text, image, audio, and video** retrieval in a single vector database.
 
-## 🔍 Overview
+## Summary
 - **Vector database:** ChromaDB with multimodal collections.
 - **Embeddings:**
   - Text → SentenceTransformers (all-MiniLM-L6-v2)
@@ -12,5 +12,5 @@ This project implements a **multimodal RAG** system that unifies **text, image, 
 - **Retrieval:** Cross-modal similarity search (e.g., text→image, text→audio, text→video).
 - **Generation:** Integration with vision-capable LLMs (GPT-4 Omni) for RAG synthesis using retrieved context.
 
-## 🧠 Technologies
+## Technologies
 Python · PyTorch · ChromaDB · Hugging Face · LangChain · OpenCLIP · CLAP
